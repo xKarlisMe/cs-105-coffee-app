@@ -1,0 +1,6 @@
+,MAE,RMSE,R2,MAPE_%
+Naive (lag_7),42.057,52.761,0.326,13.806
+XGBoost (final),23.97,30.386,0.776,7.62
+Ridge (train-only),26.439,33.053,0.735,8.247
+RandomForest (train-only),26.272,34.214,0.716,8.371
+XGBoost (train-only),24.423,30.916,0.768,7.702
